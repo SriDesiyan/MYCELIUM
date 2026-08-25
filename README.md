@@ -44,8 +44,8 @@ Rather than functioning as a simplistic aggregator or wrapper around disparate t
 5. **Cryptographic Merkle Audit Trail & Provenance:**  
    Complete SHA-256 hash chaining of all exhibit ingestions, entity merges, and investigator verification actions, ensuring end-to-end chain of custody suitable for judicial submission.
 
-6. **Interactive 3D Living Evidence Constellation with 2D Fallback:**  
-   Spatial WebGL network canvas visualizing 9 node types and 9 forensic edge relationships with depth-layered temporal z-indices, dynamic raycasting, and an automatic, high-fidelity SVG 2D topological fallback for headless, low-power, or serverless environments.
+6. **Interactive Spatial 3D Intelligence Workstation with 2D Fallback:**  
+   Spatial Three.js canvas visualizing 10 node types and forensic edge relationships with depth-layered temporal z-indices, dynamic raycasting, flowing particle streams, and an automatic, high-fidelity SVG 2D topological fallback.
 
 ---
 
@@ -67,7 +67,7 @@ FRAGMENTED DIGITAL EVIDENCE (Tor Marketplaces, Telegram Channels, BTC Transactio
                               │
                               ▼
                    KNOWLEDGE GRAPH ENGINE
-         (9 Granular Node Types ⇄ 9 Forensic Edge Types)
+         (10 Granular Node Types ⇄ 5 Forensic Edge Signal Types)
                               │
                               ▼
                  ANALYSIS OF COMPETING HYPOTHESES
@@ -84,101 +84,17 @@ FRAGMENTED DIGITAL EVIDENCE (Tor Marketplaces, Telegram Channels, BTC Transactio
 
 ---
 
-## 5. Key Features & Navigation Modules
-
-| Module | Navigation Key | Core Capabilities |
-| :--- | :--- | :--- |
-| **Command Center** | `command-center` | Active case telemetry, live KPI monitors, 3D/2D living constellation, and instant sufficiency gate status. |
-| **Guided Pipeline** | `guided-investigation` | 12-step end-to-end guided investigative demo (Operation Synthetic Cobweb) with sworn dossier export. |
-| **Knowledge Graph** | `graph` | Multi-relational canvas supporting 9 canonical node types and 9 forensic edge relationships with inspector drawer. |
-| **Entity Resolution** | `entities` | Multi-signal entity correlation, alias comparison, duplicate detection, and confidence scoring. |
-| **Evidence Exhibits** | `evidence` | Ingested multi-modal exhibits, cryptographic hashes, MIME types, and sufficiency evaluations. |
-| **Temporal Analysis** | `temporal` | Timeline analysis, active interval overlap, diurnal activity profiling, and synchronized operation detection. |
-| **Blockchain Trace** | `blockchain` | Bitcoin UTXO co-spend analysis, peeling chains, deposit clusters, and fiat off-ramp tracing. |
-| **Dark Web Intel** | `darkweb` | Tor onion metadata extraction, PGP key cross-referencing, vendor listing history, and mirror analysis. |
-| **ACH Hypotheses** | `hypotheses` | Interactive Heuer ACH matrix, inconsistency ratings, diagnostic score weighting, and bias indicators. |
-| **Lead Prioritization** | `leads` | 7-factor explainable scoring, 6-question summary cards, and investigator confirmation state machine. |
-| **Case File Dossier** | `cases` | Court-ready intelligence package generation, chain-of-custody logs, and executive briefing export. |
-| **Merkle Audit Trail** | `provenance` | Immutable SHA-256 audit log tracking every analytical decision, timestamp, and sworn badge ID. |
-
----
-
-## 6. Technology Stack
+## 5. Technology Stack
 
 - **Framework:** Next.js 16 (App Router with Turbopack)
-- **UI & State:** React 19, Tailwind CSS v4, Lucide Icons, Zustand 5
-- **3D Visualization:** Three.js with WebGL context recovery and SVG topological fallback
+- **UI & State:** React 19, Vanilla CSS Design System, Lucide Icons, Zustand 5
+- **3D Visualization:** Pure Native Three.js with WebGL context recovery and SVG topological fallback
 - **Language:** TypeScript 5 (Strict mode)
 - **Deployment Target:** Vercel (Edge-optimized, zero-config serverless deployment)
 
 ---
 
-## 7. Repository Capability Integration
-
-MYCELIUM extracts and re-engineers algorithmic insights from across open-source intelligence and forensic research into native, self-contained TypeScript engines:
-
-- **Entity & Graph Resolution:** Topological reasoning inspired by `OSINT_entity_resolution`, `entity_resolution_graph_osint`, and `splink`.
-- **Cognitive Debiasing:** Competing hypothesis structuring inspired by `Analysis-of-Competing-Hypotheses` and `EMR-ACH`.
-- **Forensics & Dark Web Analytics:** Artifact modeling inspired by `Open-Source-Blockchain-Forensics`, `TorCrawl`, and `onionscan3`.
-- **Evidence Management:** Chain-of-custody and investigative triage patterns inspired by `locard`, `AEGIS`, and `OSINT-War-Room`.
-
----
-
-## 8. Project Structure
-
-```
-mycelium/
-├── src/
-│   ├── app/
-│   │   ├── globals.css              # Tactical police intelligence design system
-│   │   ├── layout.tsx               # Root layout & font metadata
-│   │   └── page.tsx                 # Dynamic module router & lazy loading
-│   ├── components/
-│   │   ├── 3d/
-│   │   │   └── EvidenceConstellation3D.tsx # SSR-safe WebGL 3D canvas with 2D fallback
-│   │   ├── investigation/
-│   │   │   └── RightContextInspector.tsx  # Slide-over entity & evidence inspector
-│   │   └── layout/
-│   │       └── Shell.tsx            # Tri-pane desktop command shell
-│   ├── data/
-│   │   └── mock/
-│   │       └── fixtures.ts          # ~33KB Synthetic investigation dataset
-│   ├── features/                    # Feature domain modules
-│   │   ├── blockchain/
-│   │   ├── cases/
-│   │   ├── command-center/
-│   │   ├── darkweb/
-│   │   ├── entities/
-│   │   ├── evidence/
-│   │   ├── graph/
-│   │   ├── hypotheses/
-│   │   ├── investigation/
-│   │   ├── leads/
-│   │   ├── provenance/
-│   │   └── temporal/
-│   ├── lib/
-│   │   └── utils.ts                 # Formatting, IDs, and cryptographic helpers
-│   ├── services/
-│   │   ├── adapters/                # Evidence normalization adapters
-│   │   └── intelligence/            # Core original intelligence engines
-│   ├── store/
-│   │   └── intelligence.ts          # Zustand global reactive state
-│   └── types/                       # Domain data models & interfaces
-├── public/                          # Static assets
-├── .env.example                     # Environment template (no secrets)
-├── DEPLOYMENT.md                    # Exact Vercel deployment guide
-├── next.config.ts                   # Next.js configuration
-├── package.json                     # Dependencies & build scripts
-└── tsconfig.json                    # TypeScript compiler configuration
-```
-
----
-
-## 9. Local Setup & Development
-
-### Prerequisites
-- Node.js 20.x or 22.x LTS
-- npm 10.x+
+## 6. Local Setup & Development
 
 ### Quick Start
 ```bash
@@ -199,23 +115,7 @@ Open [http://localhost:3000](http://localhost:3000) in your browser.
 
 ---
 
-## 10. Environment Variables
-
-All variables are documented in `.env.example`:
-
-```bash
-NEXT_PUBLIC_APP_NAME="MYCELIUM"
-NEXT_PUBLIC_APP_ENV="production"
-NEXT_PUBLIC_APP_VERSION="1.0.0"
-NEXT_PUBLIC_ENABLE_3D="true"
-NEXT_PUBLIC_DEMO_MODE="true"
-```
-
-No secrets or private keys are required for standalone deployment.
-
----
-
-## 11. Build Verification
+## 7. Build Verification
 
 To verify production compilation locally:
 
@@ -227,7 +127,7 @@ Expected output:
 ```
 ▲ Next.js 16.3.2 (Turbopack)
 ✓ Compiled successfully
-✓ Finished TypeScript in ~2.5s (0 errors)
+✓ Finished TypeScript (0 errors)
 ✓ Generating static pages (4/4)
 Route (app)
 ┌ ○ /
@@ -236,6 +136,6 @@ Route (app)
 
 ---
 
-## 12. Vercel Deployment
+## 8. Vercel Deployment
 
 For step-by-step instructions on deploying MYCELIUM to Vercel via GitHub or the Vercel CLI, see **[`DEPLOYMENT.md`](./DEPLOYMENT.md)**.
